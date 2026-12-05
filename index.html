@@ -4,89 +4,117 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ambalan Bung Tomo & Rasuna Said | SMAIT Raflesia</title>
-    <!-- Menggunakan Tailwind CSS untuk tampilan modern -->
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans">
+<body class="bg-stone-100 text-slate-800 font-sans">
 
-    <!-- Header / Navigasi -->
-    <header class="bg-emerald-800 text-white shadow-md">
-        <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
-            <div class="text-center md:text-left mb-2 md:mb-0">
-                <span class="text-xs uppercase tracking-wider bg-emerald-700 px-2 py-1 rounded">Gudep 04.091 - 04.092</span>
-                <h1 class="text-2xl font-bold mt-1">Ambalan Bung Tomo & Rasuna Said</h1>
-                <p class="text-sm text-emerald-200">Pangkalan SMAIT Raflesia, Sukmajaya, Depok</p>
+    <!-- Header / Navigasi dengan Gradasi Hijau Tua & Aksen Kuning Emas -->
+    <header class="bg-gradient-to-r from-emerald-950 via-emerald-900 to-green-800 text-white shadow-xl border-b-4 border-amber-400">
+        <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            
+            <!-- Bagian Logo & Judul -->
+            <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+                <!-- Posisi Logo: Logo SMA di Kiri, Logo Ambalan Kuning di Sebelah Kanannya -->
+                <div class="flex items-center gap-3 bg-black/30 p-2 rounded-2xl border border-amber-400/40 shadow-inner">
+                    <img src="logo smait.jpg" alt="Logo SMAIT Raflesia" class="w-16 h-16 md:w-20 md:h-20 rounded-full object-cover border-2 border-emerald-400 shadow-md">
+                    <img src="logo ambalan.jpg" alt="Logo Ambalan Bung Tomo - Rasuna Said" class="w-16 h-16 md:w-20 md:h-20 rounded-full object-cover border-2 border-amber-400 shadow-md">
+                </div>
+
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider bg-amber-400 text-slate-950 px-3 py-1 rounded-full shadow-sm">
+                        Gudep 04.091 - 04.092
+                    </span>
+                    <h1 class="text-2xl md:text-3xl font-extrabold mt-2 tracking-tight text-white">
+                        Ambalan Bung Tomo & Rasuna Said
+                    </h1>
+                    <p class="text-sm text-amber-200 font-medium mt-0.5">
+                        Pangkalan SMAIT Raflesia • Cimanggis / Sukmajaya, Depok
+                    </p>
+                </div>
             </div>
-            <div class="italic text-emerald-100 text-sm bg-emerald-900/50 px-4 py-2 rounded-lg border border-emerald-700">
-                "Salam Pramuka!"
+
+            <!-- Salam Pramuka Badge -->
+            <div class="font-bold text-amber-300 text-sm bg-emerald-950/80 px-5 py-2.5 rounded-xl border-2 border-amber-400/60 shadow-md tracking-wide">
+                ⚜️ "Salam Pramuka!"
             </div>
         </div>
     </header>
 
     <!-- Konten Utama -->
-    <main class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+    <main class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-3 gap-7">
 
         <!-- Kotak 1: Progres Program Kerja (Proker) -->
-        <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+        <section class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-amber-400 hover:shadow-lg transition">
             <div class="flex items-center gap-3 mb-4">
-                <div class="bg-blue-100 text-blue-800 p-3 rounded-lg font-bold">📊</div>
-                <h2 class="text-lg font-semibold text-slate-900">Progres Proker</h2>
+                <div class="bg-amber-100 text-amber-700 p-3 rounded-xl font-bold text-xl">📊</div>
+                <h2 class="text-lg font-bold text-emerald-950">Progres Proker</h2>
             </div>
-            <p class="text-sm text-slate-600 mb-4">Pantau perkembangan dan status pelaksanaan program kerja ambalan periode ini.</p>
+            <p class="text-sm text-slate-600 mb-5">Pantau perkembangan dan status pelaksanaan program kerja ambalan periode ini.</p>
             <ul class="space-y-3 text-sm">
-                <li class="bg-slate-50 p-3 rounded border border-slate-100 flex justify-between items-center">
-                    <span>Persiapan Gotong Royong</span>
-                    <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded font-medium">On Progress</span>
+                <li class="bg-amber-50/60 p-3.5 rounded-xl border border-amber-200/80 flex justify-between items-center">
+                    <span class="font-medium text-slate-800">Persiapan Gotong Royong</span>
+                    <span class="bg-amber-400 text-slate-950 text-xs px-2.5 py-1 rounded-full font-bold">On Progress</span>
                 </li>
-                <li class="bg-slate-50 p-3 rounded border border-slate-100 flex justify-between items-center">
-                    <span>Pelatihan Design Thinking</span>
-                    <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded font-medium">Selesai</span>
+                <li class="bg-emerald-50/60 p-3.5 rounded-xl border border-emerald-200/80 flex justify-between items-center">
+                    <span class="font-medium text-slate-800">Pelatihan Design Thinking</span>
+                    <span class="bg-emerald-600 text-white text-xs px-2.5 py-1 rounded-full font-bold">Selesai</span>
                 </li>
-                <li class="bg-slate-50 p-3 rounded border border-slate-100 flex justify-between items-center">
-                    <span>Pencapaian SKU / SKK</span>
-                    <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded font-medium">Berkala</span>
+                <li class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 flex justify-between items-center">
+                    <span class="font-medium text-slate-800">Pencapaian SKU / SKK</span>
+                    <span class="bg-slate-800 text-amber-300 text-xs px-2.5 py-1 rounded-full font-bold">Berkala</span>
                 </li>
             </ul>
         </section>
 
         <!-- Kotak 2: Administrasi -->
-        <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+        <section class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-emerald-700 hover:shadow-lg transition">
             <div class="flex items-center gap-3 mb-4">
-                <div class="bg-emerald-100 text-emerald-800 p-3 rounded-lg font-bold">📁</div>
-                <h2 class="text-lg font-semibold text-slate-900">Administrasi</h2>
+                <div class="bg-emerald-100 text-emerald-800 p-3 rounded-xl font-bold text-xl">📁</div>
+                <h2 class="text-lg font-bold text-emerald-950">Administrasi</h2>
             </div>
-            <p class="text-sm text-slate-600 mb-4">Arsip surat, data anggota ambalan, dan format laporan kegiatan gudep.</p>
+            <p class="text-sm text-slate-600 mb-5">Arsip surat, data anggota ambalan, dan format laporan kegiatan gudep.</p>
             <ul class="space-y-3 text-sm">
                 <li>
-                    <a href="#" class="block bg-slate-50 hover:bg-slate-100 p-3 rounded border border-slate-100 text-emerald-700 font-medium transition">📄 Format Surat Masuk & Keluar</a>
+                    <a href="#" class="block bg-emerald-50/70 hover:bg-emerald-100 p-3.5 rounded-xl border border-emerald-200 text-emerald-900 font-semibold transition">
+                        📄 Format Surat Masuk & Keluar
+                    </a>
                 </li>
                 <li>
-                    <a href="#" class="block bg-slate-50 hover:bg-slate-100 p-3 rounded border border-slate-100 text-emerald-700 font-medium transition">📋 Daftar Anggota Ambalan</a>
+                    <a href="#" class="block bg-emerald-50/70 hover:bg-emerald-100 p-3.5 rounded-xl border border-emerald-200 text-emerald-900 font-semibold transition">
+                        📋 Daftar Anggota Ambalan
+                    </a>
                 </li>
                 <li>
-                    <a href="#" class="block bg-slate-50 hover:bg-slate-100 p-3 rounded border border-slate-100 text-emerald-700 font-medium transition">📈 Link Platform Scout for SDGs</a>
+                    <a href="#" class="block bg-emerald-50/70 hover:bg-emerald-100 p-3.5 rounded-xl border border-emerald-200 text-emerald-900 font-semibold transition">
+                        📈 Link Platform Scout for SDGs
+                    </a>
                 </li>
             </ul>
         </section>
 
         <!-- Kotak 3: Dokumentasi -->
-        <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+        <section class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-slate-900 hover:shadow-lg transition">
             <div class="flex items-center gap-3 mb-4">
-                <div class="bg-purple-100 text-purple-800 p-3 rounded-lg font-bold">📸</div>
-                <h2 class="text-lg font-semibold text-slate-900">Dokumentasi</h2>
+                <div class="bg-slate-900 text-amber-400 p-3 rounded-xl font-bold text-xl">📸</div>
+                <h2 class="text-lg font-bold text-emerald-950">Dokumentasi</h2>
             </div>
-            <p class="text-sm text-slate-600 mb-4">Galeri foto dan rekam jejak kegiatan bakti sosial serta aksi lingkungan.</p>
-            <div class="grid grid-cols-2 gap-2 text-center text-xs text-slate-500">
-                <div class="bg-slate-100 h-24 rounded flex items-center justify-center border border-slate-200">Foto Kegiatan 1</div>
-                <div class="bg-slate-100 h-24 rounded flex items-center justify-center border border-slate-200">Foto Kegiatan 2</div>
+            <p class="text-sm text-slate-600 mb-5">Galeri foto dan rekam jejak kegiatan bakti sosial serta aksi lingkungan.</p>
+            <div class="grid grid-cols-2 gap-3 text-center text-xs font-medium text-slate-600">
+                <div class="bg-stone-100 h-28 rounded-xl flex items-center justify-center border-2 border-dashed border-slate-300">
+                    Foto Kegiatan 1
+                </div>
+                <div class="bg-stone-100 h-28 rounded-xl flex items-center justify-center border-2 border-dashed border-slate-300">
+                    Foto Kegiatan 2
+                </div>
             </div>
         </section>
 
     </main>
 
     <!-- Footer -->
-    <footer class="max-w-6xl mx-auto px-4 py-6 text-center text-xs text-slate-500 border-t border-slate-200 mt-8">
-        © 2026 Ambalan Bung Tomo & Rasuna Said • Gudep 04.091 - 04.092 • Pangkalan SMAIT Raflesia, Depok
+    <footer class="bg-emerald-950 text-emerald-200 py-6 text-center text-xs border-t-4 border-amber-400 mt-10">
+        <p class="font-semibold text-white">© 2026 Ambalan Bung Tomo & Rasuna Said</p>
+        <p class="mt-1 text-emerald-300/80">Gudep 04.091 - 04.092 • Pangkalan SMAIT Raflesia, Depok</p>
     </footer>
 
 </body>
