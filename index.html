@@ -422,4 +422,100 @@
                         <h3 class="font-bold text-base text-emerald-950 mt-1">Folder Utama Dokumentasi 2024/2025</h3>
                         <p class="text-xs text-slate-600">Ganti href dengan link folder Google Drive periode 2024/2025.</p>
                     </div>
-                    <a href="GANTI_LINK_DRIVE_2024_2025" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-amber-300 font-bold text
+                    <a href="GANTI_LINK_DRIVE_2024_2025" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-amber-300 font-bold text-xs px-4 py-2.5 rounded-xl shadow transition shrink-0">
+                        Buka Google Drive ↗
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                    <a href="GANTI_LINK_DRIVE_2425_KEGIATAN_1" target="_blank" rel="noopener noreferrer" class="block bg-stone-50 hover:bg-amber-50/70 border border-slate-200 hover:border-amber-300 p-4 rounded-xl transition">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-2 py-0.5 rounded">Drive • 2024/2025</span>
+                        <h4 class="font-bold text-slate-800 mt-2">Musyawarah Ambalan</h4>
+                        <p class="text-xs text-slate-500 mt-1">Lihat foto & berkas di Google Drive ↗</p>
+                    </a>
+
+                    <a href="GANTI_LINK_DRIVE_2425_KEGIATAN_2" target="_blank" rel="noopener noreferrer" class="block bg-stone-50 hover:bg-amber-50/70 border border-slate-200 hover:border-amber-300 p-4 rounded-xl transition">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-2 py-0.5 rounded">Drive • 2024/2025</span>
+                        <h4 class="font-bold text-slate-800 mt-2">Bakti Sosial & Lingkungan</h4>
+                        <p class="text-xs text-slate-500 mt-1">Lihat foto & berkas di Google Drive ↗</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-950 text-emerald-200 py-6 text-center text-xs border-t-4 border-amber-400 mt-10">
+        <p class="font-semibold text-white">© 2026 Ambalan Bung Tomo & Rasuna Said</p>
+        <p class="mt-1 text-emerald-300/80">Gudep 04.091 - 04.092 • Pangkalan SMAIT Raflesia, Cimanggis, Depok</p>
+    </footer>
+
+    <script>
+        function filterProker(status) {
+            const items = document.querySelectorAll('.proker-item');
+            const buttons = document.querySelectorAll('.proker-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-emerald-900', 'text-white');
+                btn.classList.add('text-slate-600', 'hover:bg-stone-200');
+            });
+
+            const activeBtn = document.getElementById('btn-proker-' + status);
+            if (activeBtn) {
+                activeBtn.classList.add('bg-emerald-900', 'text-white');
+                activeBtn.classList.remove('text-slate-600', 'hover:bg-stone-200');
+            }
+
+            items.forEach(item => {
+                if (status === 'semua' || item.dataset.status === status) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        function switchStruktur(periode) {
+            const contents = document.querySelectorAll('.struktur-content');
+            const tabs = document.querySelectorAll('.struktur-tab');
+
+            contents.forEach(c => c.classList.add('hidden'));
+            tabs.forEach(t => {
+                t.classList.remove('bg-emerald-900', 'text-amber-300', 'shadow');
+                t.classList.add('text-slate-600', 'hover:bg-stone-200');
+            });
+
+            const targetContent = document.getElementById('struktur-' + periode);
+            if (targetContent) targetContent.classList.remove('hidden');
+
+            const activeTab = document.getElementById('str-tab-' + periode);
+            if (activeTab) {
+                activeTab.classList.add('bg-emerald-900', 'text-amber-300', 'shadow');
+                activeTab.classList.remove('text-slate-600', 'hover:bg-stone-200');
+            }
+        }
+
+        function switchPeriode(periode) {
+            const galleries = document.querySelectorAll('.galeri-content');
+            const tabs = document.querySelectorAll('.periode-tab');
+
+            galleries.forEach(g => g.classList.add('hidden'));
+            tabs.forEach(t => {
+                t.classList.remove('bg-slate-900', 'text-amber-400', 'shadow');
+                t.classList.add('text-slate-600', 'hover:bg-stone-200');
+            });
+
+            const targetGallery = document.getElementById('galeri-' + periode);
+            if (targetGallery) targetGallery.classList.remove('hidden');
+
+            const activeTab = document.getElementById('doc-tab-' + periode);
+            if (activeTab) {
+                activeTab.classList.add('bg-slate-900', 'text-amber-400', 'shadow');
+                activeTab.classList.remove('text-slate-600', 'hover:bg-stone-200');
+            }
+        }
+    </script>
+
+</body>
+</html>
