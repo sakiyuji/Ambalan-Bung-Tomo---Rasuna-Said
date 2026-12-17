@@ -41,7 +41,7 @@
     <!-- Konten Utama -->
     <main class="max-w-6xl mx-auto px-4 py-10 space-y-8 flex-grow w-full">
 
-        <!-- Baris Atas: Progres Proker (2 kolom) & Administrasi (1 kolom) -->
+        <!-- Baris 1: Progres Proker (2 kolom) & Administrasi (1 kolom) -->
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
 
             <!-- Kotak 1: Progres Program Kerja (Proker) -->
@@ -130,7 +130,121 @@
 
         </div>
 
-        <!-- Baris Bawah: Dokumentasi Berdasarkan Periode -->
+        <!-- Baris 2: Struktur Organisasi Berdasarkan Periode -->
+        <section class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-emerald-800">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <div class="bg-emerald-100 text-emerald-900 p-3 rounded-xl font-bold text-xl">👥</div>
+                    <div>
+                        <h2 class="text-lg font-bold text-emerald-950">Struktur Dewan Ambalan</h2>
+                        <p class="text-xs text-slate-500">Susunan Pembina, Fasilitator, dan Pengurus Ambalan per periode.</p>
+                    </div>
+                </div>
+
+                <!-- Tab Pilihan Periode Struktur -->
+                <div class="flex gap-2 bg-stone-100 p-1.5 rounded-xl text-sm font-bold">
+                    <button onclick="switchStruktur('2425')" id="tab-str-2425" class="struktur-tab px-4 py-2 rounded-lg text-slate-600 hover:bg-stone-200 transition">
+                        Periode 2024/2025
+                    </button>
+                    <button onclick="switchStruktur('2526')" id="tab-str-2526" class="struktur-tab px-4 py-2 rounded-lg bg-emerald-900 text-amber-300 shadow transition">
+                        Periode 2025/2026
+                    </button>
+                </div>
+            </div>
+
+            <!-- Struktur Periode 2025/2026 (Default Aktif) -->
+            <div id="struktur-2526" class="struktur-content space-y-6">
+                <!-- Pembina & Fasilitator -->
+                <div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-emerald-800 mb-3 text-center">Pembina & Fasilitator</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
+                        <div class="bg-emerald-50/70 border border-emerald-200 p-4 rounded-xl text-center">
+                            <div class="w-12 h-12 mx-auto rounded-full bg-emerald-900 text-amber-300 flex items-center justify-center font-bold text-lg mb-2">P</div>
+                            <p class="text-xs font-bold text-emerald-700 uppercase">Pembina Gudep</p>
+                            <p class="font-bold text-slate-800 mt-0.5">[Nama Pembina]</p>
+                        </div>
+                        <div class="bg-emerald-50/70 border border-emerald-200 p-4 rounded-xl text-center">
+                            <div class="w-12 h-12 mx-auto rounded-full bg-emerald-900 text-amber-300 flex items-center justify-center font-bold text-lg mb-2">F</div>
+                            <p class="text-xs font-bold text-emerald-700 uppercase">Fasilitator</p>
+                            <p class="font-bold text-slate-800 mt-0.5">[Nama Fasilitator]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pengurus Inti -->
+                <div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-3 text-center">Pengurus Inti (BPH)</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="bg-amber-50/60 border border-amber-300/80 p-4 rounded-xl text-center">
+                            <p class="text-xs font-bold text-amber-800 uppercase">Pradana (Putra / Putri)</p>
+                            <p class="font-bold text-slate-800 mt-1">[Nama Pradana]</p>
+                        </div>
+                        <div class="bg-amber-50/60 border border-amber-300/80 p-4 rounded-xl text-center">
+                            <p class="text-xs font-bold text-amber-800 uppercase">Pemangku Adat</p>
+                            <p class="font-bold text-slate-800 mt-1">[Nama Pemangku Adat]</p>
+                        </div>
+                        <div class="bg-amber-50/60 border border-amber-300/80 p-4 rounded-xl text-center">
+                            <p class="text-xs font-bold text-amber-800 uppercase">Kerani (Sekretaris)</p>
+                            <p class="font-bold text-slate-800 mt-1">[Nama Kerani]</p>
+                        </div>
+                        <div class="bg-amber-50/60 border border-amber-300/80 p-4 rounded-xl text-center">
+                            <p class="text-xs font-bold text-amber-800 uppercase">Juru Uang (Bendahara)</p>
+                            <p class="font-bold text-slate-800 mt-1">[Nama Juru Uang]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bidang-Bidang -->
+                <div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-3 text-center">Koordinator Bidang</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-center">
+                        <div class="bg-stone-50 border border-slate-200 p-3.5 rounded-xl">
+                            <p class="text-xs font-bold text-slate-500 uppercase">Giat / Kegiatan</p>
+                            <p class="font-semibold text-sm text-slate-800 mt-1">[Nama Anggota]</p>
+                        </div>
+                        <div class="bg-stone-50 border border-slate-200 p-3.5 rounded-xl">
+                            <p class="text-xs font-bold text-slate-500 uppercase">Tekpram / Litev</p>
+                            <p class="font-semibold text-sm text-slate-800 mt-1">[Nama Anggota]</p>
+                        </div>
+                        <div class="bg-stone-50 border border-slate-200 p-3.5 rounded-xl">
+                            <p class="text-xs font-bold text-slate-500 uppercase">Humas / Media</p>
+                            <p class="font-semibold text-sm text-slate-800 mt-1">[Nama Anggota]</p>
+                        </div>
+                        <div class="bg-stone-50 border border-slate-200 p-3.5 rounded-xl">
+                            <p class="text-xs font-bold text-slate-500 uppercase">Sarpras / Logistik</p>
+                            <p class="font-semibold text-sm text-slate-800 mt-1">[Nama Anggota]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Struktur Periode 2024/2025 (Tersembunyi Awalnya) -->
+            <div id="struktur-2425" class="struktur-content hidden space-y-6">
+                <div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-3 text-center">Arsip Pengurus Inti 2024/2025</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="bg-stone-50 border border-slate-200 p-4 rounded-xl text-center">
+                            <p class="text-xs font-bold text-slate-500 uppercase">Pradana (Putra / Putri)</p>
+                            <p class="font-bold text-slate-800 mt-1">[Nama Pradana 24/25]</p>
+                        </div>
+                        <div class="bg-stone-50 border border-slate-200 p-4 rounded-xl text-center">
+                            <p class="text-xs font-bold text-slate-500 uppercase">Pemangku Adat</p>
+                            <p class="font-bold text-slate-800 mt-1">[Nama Pemangku Adat 24/25]</p>
+                        </div>
+                        <div class="bg-stone-50 border border-slate-200 p-4 rounded-xl text-center">
+                            <p class="text-xs font-bold text-slate-500 uppercase">Kerani (Sekretaris)</p>
+                            <p class="font-bold text-slate-800 mt-1">[Nama Kerani 24/25]</p>
+                        </div>
+                        <div class="bg-stone-50 border border-slate-200 p-4 rounded-xl text-center">
+                            <p class="text-xs font-bold text-slate-500 uppercase">Juru Uang (Bendahara)</p>
+                            <p class="font-bold text-slate-800 mt-1">[Nama Juru Uang 24/25]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Baris 3: Dokumentasi Berdasarkan Periode -->
         <section class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-slate-900">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
                 <div class="flex items-center gap-3">
@@ -141,7 +255,7 @@
                     </div>
                 </div>
 
-                <!-- Tab Pilihan Periode -->
+                <!-- Tab Pilihan Periode Dokumentasi -->
                 <div class="flex gap-2 bg-stone-100 p-1.5 rounded-xl text-sm font-bold">
                     <button onclick="switchPeriode('2425')" id="tab-2425" class="periode-tab px-4 py-2 rounded-lg text-slate-600 hover:bg-stone-200 transition">
                         Periode 2024/2025
@@ -155,7 +269,6 @@
             <!-- Galeri Periode 2025/2026 (Default Aktif) -->
             <div id="galeri-2526" class="galeri-content grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                 <div class="group bg-stone-50 rounded-xl border border-slate-200 overflow-hidden">
-                    <!-- Ganti div ini dengan <img src="nama-foto.jpg" class="w-full h-44 object-cover"> nanti -->
                     <div class="bg-stone-200 h-44 flex items-center justify-center text-xs font-medium text-slate-500 border-b border-dashed border-slate-300">
                         Foto Kegiatan 2025/26 #1
                     </div>
@@ -213,56 +326,4 @@
                     </div>
                 </div>
             </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-emerald-950 text-emerald-200 py-6 text-center text-xs border-t-4 border-amber-400 mt-10">
-        <p class="font-semibold text-white">© 2026 Ambalan Bung Tomo & Rasuna Said</p>
-        <p class="mt-1 text-emerald-300/80">Gudep 04.091 - 04.092 • Pangkalan SMAIT Raflesia, Cimanggis, Depok</p>
-    </footer>
-
-    <!-- Script untuk Filter Proker & Tab Periode -->
-    <script>
-        function filterProker(status) {
-            const items = document.querySelectorAll('.proker-item');
-            const buttons = document.querySelectorAll('.proker-btn');
-
-            buttons.forEach(btn => {
-                btn.classList.remove('bg-emerald-900', 'text-white');
-                btn.classList.add('text-slate-600', 'hover:bg-stone-200');
-            });
-
-            const activeBtn = document.getElementById('btn-proker-' + status);
-            activeBtn.classList.add('bg-emerald-900', 'text-white');
-            activeBtn.classList.remove('text-slate-600', 'hover:bg-stone-200');
-
-            items.forEach(item => {
-                if (status === 'semua' || item.dataset.status === status) {
-                    item.classList.remove('hidden');
-                } else {
-                    item.classList.add('hidden');
-                }
-            });
-        }
-
-        function switchPeriode(periode) {
-            const galleries = document.querySelectorAll('.galeri-content');
-            const tabs = document.querySelectorAll('.periode-tab');
-
-            galleries.forEach(g => g.classList.add('hidden'));
-            tabs.forEach(t => {
-                t.classList.remove('bg-slate-900', 'text-amber-400', 'shadow');
-                t.classList.add('text-slate-600', 'hover:bg-stone-200');
-            });
-
-            document.getElementById('galeri-' + periode).classList.remove('hidden');
-            const activeTab = document.getElementById('tab-' + periode);
-            activeTab.classList.add('bg-slate-900', 'text-amber-400', 'shadow');
-            activeTab.classList.remove('text-slate-600', 'hover:bg-stone-200');
-        }
-    </script>
-
-</body>
-</html>
+        </section
