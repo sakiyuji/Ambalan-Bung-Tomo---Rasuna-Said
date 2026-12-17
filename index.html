@@ -327,7 +327,7 @@
         </section>
 
         <!-- Baris 3: Dokumentasi Kegiatan (Link Google Drive per Periode) -->
-        <section class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-slate-900">
+        <section id="dokumentasi-drive" class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-slate-900">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
                 <div class="flex items-center gap-3">
                     <div class="bg-slate-900 text-amber-400 p-3 rounded-xl font-bold text-xl">📁</div>
@@ -352,31 +352,31 @@
                 <div class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div>
                         <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-800 bg-emerald-200/80 px-2 py-0.5 rounded">Periode 2025/2026</span>
-                        <h3 class="font-bold text-base text-emerald-950 mt-1">Folder Utama Dokumentasi 2025/2026</h3>
-                        <p class="text-xs text-slate-600">Ganti href dengan link folder Google Drive periode 2025/2026.</p>
+                        <h3 class="font-bold text-base text-emerald-950 mt-1">Folder Dokumentasi Ambalan 2025/2026</h3>
+                        <p class="text-xs text-slate-600">Arsip foto dan dokumen kegiatan periode 2025/2026 di Google Drive.</p>
                     </div>
-                    <a href="GANTI_LINK_DRIVE_2025_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-emerald-900 hover:bg-emerald-800 text-amber-300 font-bold text-xs px-4 py-2.5 rounded-xl shadow transition shrink-0">
-                        Buka Google Drive ↗
+                    <a href="https://drive.google.com/drive/folders/1vzAcq_N6yxixf3A_5LcSaKb-UD_2ZMmV?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-emerald-900 hover:bg-emerald-800 text-amber-300 font-bold text-xs px-4 py-2.5 rounded-xl shadow transition shrink-0">
+                        Buka Google Drive 2025/2026 ↗
                     </a>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
-                    <a href="GANTI_LINK_DRIVE_2526_KEGIATAN_1" target="_blank" rel="noopener noreferrer" class="block bg-stone-50 hover:bg-amber-50/70 border border-slate-200 hover:border-amber-300 p-4 rounded-xl transition">
+                    <a href="https://drive.google.com/drive/folders/1vzAcq_N6yxixf3A_5LcSaKb-UD_2ZMmV?usp=sharing" target="_blank" rel="noopener noreferrer" class="block bg-stone-50 hover:bg-amber-50/70 border border-slate-200 hover:border-amber-300 p-4 rounded-xl transition">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">Drive • 2025/2026</span>
                         <h4 class="font-bold text-slate-800 mt-2">Pelatihan Design Thinking</h4>
-                        <p class="text-xs text-slate-500 mt-1">Lihat foto & berkas di Google Drive ↗</p>
+                        <p class="text-xs text-slate-500 mt-1">Buka folder dokumentasi di Google Drive ↗</p>
                     </a>
 
-                    <a href="GANTI_LINK_DRIVE_2526_KEGIATAN_2" target="_blank" rel="noopener noreferrer" class="block bg-stone-50 hover:bg-amber-50/70 border border-slate-200 hover:border-amber-300 p-4 rounded-xl transition">
+                    <a href="https://drive.google.com/drive/folders/1vzAcq_N6yxixf3A_5LcSaKb-UD_2ZMmV?usp=sharing" target="_blank" rel="noopener noreferrer" class="block bg-stone-50 hover:bg-amber-50/70 border border-slate-200 hover:border-amber-300 p-4 rounded-xl transition">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">Drive • 2025/2026</span>
                         <h4 class="font-bold text-slate-800 mt-2">Persiapan Gotong Royong</h4>
-                        <p class="text-xs text-slate-500 mt-1">Lihat foto & berkas di Google Drive ↗</p>
+                        <p class="text-xs text-slate-500 mt-1">Buka folder dokumentasi di Google Drive ↗</p>
                     </a>
 
-                    <a href="GANTI_LINK_DRIVE_2526_KEGIATAN_3" target="_blank" rel="noopener noreferrer" class="block bg-stone-50 hover:bg-amber-50/70 border border-slate-200 hover:border-amber-300 p-4 rounded-xl transition">
+                    <a href="https://drive.google.com/drive/folders/1vzAcq_N6yxixf3A_5LcSaKb-UD_2ZMmV?usp=sharing" target="_blank" rel="noopener noreferrer" class="block bg-stone-50 hover:bg-amber-50/70 border border-slate-200 hover:border-amber-300 p-4 rounded-xl transition">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">Drive • 2025/2026</span>
                         <h4 class="font-bold text-slate-800 mt-2">Latihan Rutin Mingguan</h4>
-                        <p class="text-xs text-slate-500 mt-1">Lihat foto & berkas di Google Drive ↗</p>
+                        <p class="text-xs text-slate-500 mt-1">Buka folder dokumentasi di Google Drive ↗</p>
                     </a>
                 </div>
             </div>
@@ -478,11 +478,4 @@
 
             const activeTab = document.getElementById('doc-tab-' + periode);
             if (activeTab) {
-                activeTab.classList.add('bg-slate-900', 'text-amber-400', 'shadow');
-                activeTab.classList.remove('text-slate-600', 'hover:bg-stone-200');
-            }
-        }
-    </script>
-
-</body>
-</html>
+                activeTab.classList.add('bg-slate-900', 'text
